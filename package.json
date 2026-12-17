@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-session-persona",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Per-session persona prompts for DeepSeek Harness",
+  "license": "MIT",
+  "author": "Rextronlim",
+  "homepage": "https://github.com/Rextronlim/dsh-session-persona#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rextronlim/dsh-session-persona.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rextronlim/dsh-session-persona/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "persona",
+    "session"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "personas",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

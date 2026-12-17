@@ -1,0 +1,12 @@
+# Local persona data — private role prompts and per-session assignments stay local.
+personas/*.txt
+personas/角色人格/
+personas/assignments.json
+personas/*.trace
+personas/*.tmp
+
+# Local tooling noise.
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

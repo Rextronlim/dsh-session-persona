@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "会话独立人格",
+    "description": "为每个会话单独配置人格提示词。在输入框发送 /persona list 查看可用人格，/persona 名字 切换当前会话人格，/persona default 恢复默认。新会话默认使用 DeepSeek Harness 标准人格。",
+    "detail": "docs/DETAIL.md"
+  }
+}

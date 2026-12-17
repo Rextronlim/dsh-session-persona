@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session personas",
+    "description": "Give each Session its own persona prompt. Use /persona list to see the available personas, /persona <name> to switch this Session, and /persona default to return to the standard Harness persona. New Sessions start with the default persona.",
+    "detail": "docs/DETAIL.md"
+  }
+}
