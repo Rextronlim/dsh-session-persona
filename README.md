@@ -20,6 +20,8 @@ dsh-session-persona/
 ├─ cordis.patch.yml      # bundle patch：注册插件并覆盖 standard 预设的人格前缀模板
 ├─ package.json
 ├─ icon.svg
+├─ assets/
+│  └─ icon-180.png        # 插件市场卡片图标（180×180 位图）
 ├─ locale/               # 插件管理页显示文案（英文 / 中文）
 ├─ docs/
 │  ├─ DETAIL.md          # 插件详情页

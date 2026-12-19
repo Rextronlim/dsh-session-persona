@@ -32,7 +32,8 @@
     "locale",
     "docs",
     "personas",
-    "icon.svg"
+    "icon.svg",
+    "assets"
   ],
   "dsh": {
     "bundle": {
